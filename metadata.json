@@ -1,0 +1,8 @@
+{
+  "name": "Gujarat IGSMS Prototype",
+  "description": "A unified, citizen-centric platform for Integrated Grievance & Service Management (IGSMS) for the State of Gujarat, featuring AI-powered categorization, multilingual support, and role-based analytics dashboards.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
